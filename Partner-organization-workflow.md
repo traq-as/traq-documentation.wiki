@@ -3,4 +3,4 @@ This functionality allows users to function as a partner account and create sub-
 
 # Prerequisites
 
-* Super controller in a partner account is needed for creating sub organizations. Traq admin needs to activate this before partner workflow can be used.
+* Super controller in a partner account is needed for creating sub organizations. Traq admin needs to activate this before partner workflow can be used. Ask Traq-support if you need to activate this functionality.
