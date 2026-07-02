@@ -4,7 +4,7 @@ These processor API endpoints are scoped to a specific controller, and `controll
 
 ## GET /api/controllers/:controller_id/processors
 
-This endpoint retrieves all processors for the current organization.
+This endpoint retrieves all processors for the specified controller.
 
 **Parameters**: None
 
@@ -106,7 +106,7 @@ This endpoint creates a new processor.
 
 ## PUT /api/controllers/:controller_id/processors/:id
 
-This endpoint update a new processor.
+This endpoint updates an existing processor.
 
 **Parameters**:
 
