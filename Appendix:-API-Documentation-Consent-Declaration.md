@@ -66,7 +66,7 @@ This endpoint is used to create a new consent declaration.
 ---
 ## Endpoint: `PUT /api/consent_declarations/:id`
 
-This endpoint is used to update a new consent declaration.
+This endpoint is used to update an existing consent declaration.
 
 All the fields listed in create endpoint are updatable except:
 * `controller_id`
