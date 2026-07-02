@@ -104,7 +104,7 @@ This endpoint creates a new controller.
 
 ## PUT /api/controllers/:id
 
-This endpoint update a new controller.
+This endpoint updates an existing controller.
 
 **Parameters**:
 
